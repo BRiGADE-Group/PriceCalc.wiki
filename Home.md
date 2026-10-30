@@ -1,10 +1,11 @@
-Welcome to the PriceCalc wiki!
+# Welcome to the PriceCalc wiki!
 
-wait... what do people usually puts in here? whatever
+You can start with generating and checking random realistic AppIDs using the genids.py script, works great but early days,
 
-Here's how to use:
+Or you can make the list yourself with actual popular games/games that you want to be more realisitc.
 
-simply run the genids.py, wait until you have enough valid ids saves
-then run the calc.py and wait
+Then just use the main.py, it should spawn a GUI and the rest should be easy!
 
-The main.py? Let's not talk about it <3
+# 
+
+*Encountered a problem?* -> Open an issue now!
